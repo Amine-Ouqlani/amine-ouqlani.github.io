@@ -12,6 +12,7 @@ Live site: https://amine-ouqlani.github.io
 - `assets/css/style.css`, `assets/js/script.js` — styles and behaviour
 - `assets/images/` — photos and project images
 - `assets/docs/` — PDFs linked from the site (TIPE presentation, revision books, CV)
+- `assets/docs/cv-source/` — LaTeX source of both CVs (`cvstyle.tex` is the shared layout). Rebuild with `pdflatex Ahmed-Amine-Ouqlani-CV-EN.tex` and `pdflatex Ahmed-Amine-Ouqlani-CV.tex`, then copy the PDFs into `assets/docs/`
 
 ## Credits
 

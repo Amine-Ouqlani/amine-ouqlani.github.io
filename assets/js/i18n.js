@@ -163,6 +163,36 @@ const FR = {
   "What the organization does, what you did there, and what it taught you.":
     "Ce que fait l'organisation, ce que vous y avez fait, et ce que cela vous a appris.",
 
+  /* ---------- added: purpose, takeaways, sport & German ---------- */
+  "This ePortfolio brings together my engineering projects, my civic engagement, my international mobility plans and my career development work. It shows who I am, what I can already do and where I am heading, as I prepare for my first internship and an exchange semester abroad.":
+    "Cet ePortfolio rassemble mes projets d'ingénierie, mon engagement civique, mes projets de mobilité internationale et mon travail d'orientation professionnelle. Il montre qui je suis, ce que je sais déjà faire et où je vais, alors que je prépare mon premier stage et un semestre d'échange à l'étranger.",
+  "delivering a working tool in a very short time with a team partly formed on the day: splitting the work, agreeing quickly on priorities, checking what AI-assisted code really does, and presenting the result clearly to a jury.":
+    "livrer un outil qui fonctionne en très peu de temps, avec une équipe formée en partie sur place : se répartir le travail, se mettre vite d'accord sur les priorités, vérifier ce que fait vraiment le code écrit avec l'IA, et présenter clairement le résultat à un jury.",
+  "going from a physical model to a real system: modeling the drone, choosing and comparing controllers, and dealing with real sensor measurements. It is the project that made me want to work in automatic control and embedded systems.":
+    "passer d'un modèle physique à un système réel : modéliser le drone, choisir et comparer des correcteurs, et travailler avec de vraies mesures de capteurs. C'est le projet qui m'a donné envie de travailler dans l'automatique et les systèmes embarqués.",
+  "turning control theory into a tool anyone can use, and linking time-domain behavior to frequency-domain tools (Bode plot, margins, poles). Writing automated tests taught me to check my code against the theory instead of trusting it.":
+    "transformer la théorie de l'automatique en un outil utilisable par tous, et relier le comportement temporel aux outils fréquentiels (diagramme de Bode, marges, pôles). Écrire des tests automatisés m'a appris à vérifier mon code par rapport à la théorie au lieu de lui faire confiance.",
+  "a much deeper understanding of my power electronics course: seeing the waveforms switch period by period made the formulas concrete, and building the voltage loop connected power electronics with automatic control.":
+    "une compréhension bien plus profonde de mon cours d'électronique de puissance : voir les signaux commuter période par période a rendu les formules concrètes, et construire la boucle de tension a relié l'électronique de puissance à l'automatique.",
+  "explaining difficult notions simply, organizing a large amount of knowledge into a clear structure, and producing rigorous technical documents in LaTeX, a skill I now use for all my engineering work.":
+    "expliquer simplement des notions difficiles, organiser une grande quantité de connaissances dans une structure claire, et produire des documents techniques rigoureux en LaTeX, une compétence que j'utilise désormais pour tout mon travail d'ingénieur.",
+  "designing a product for real users, the students I tutor, and automating a workflow so that it stays reliable as the content grows.":
+    "concevoir un produit pour de vrais utilisateurs, les élèves que j'accompagne, et automatiser une chaîne de production pour qu'elle reste fiable à mesure que le contenu grandit.",
+  "What I learned:":
+    "Ce que j'en retire :",
+  "What I learn from it":
+    "Ce que j'en apprends",
+  "Playing in a team every week teaches me to communicate quickly, to adapt to the way others play and to stay committed when a match is going badly: the same qualities I need in team projects such as the hackathon.":
+    "Jouer en équipe chaque semaine m'apprend à communiquer vite, à m'adapter au jeu des autres et à rester investi quand un match tourne mal : les mêmes qualités dont j'ai besoin dans les projets d'équipe, comme le hackathon.",
+  "Learning German":
+    "Apprendre l'allemand",
+  "How":
+    "Comment",
+  "German classes this year, and I keep my own revision notes in LaTeX, organized by grammar point.":
+    "Des cours d'allemand cette année, et je tiens mes propres fiches de révision en LaTeX, organisées par point de grammaire.",
+  "Two of my exchange choices, TUM in Munich and RWTH in Aachen, are in Germany, a country at the heart of the aerospace, automotive and industrial automation sectors. Learning German now will help me study there and work with German-speaking teams.":
+    "Deux de mes choix d'échange, la TUM à Munich et la RWTH à Aix-la-Chapelle, sont en Allemagne, un pays au cœur de l'aéronautique, de l'automobile et de l'automatisation industrielle. Apprendre l'allemand dès maintenant m'aidera à y étudier et à travailler avec des équipes germanophones.",
+
   "Sustainability & Civic Engagement": "Développement durable & engagement civique",
   "International Mobility": "Mobilité internationale",
   "Career Development": "Développement de carrière",

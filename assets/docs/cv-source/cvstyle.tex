@@ -1,0 +1,37 @@
+% Shared layout for the EN and FR CVs (pdflatex)
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=0pt]{geometry}
+\usepackage{xcolor,tikz,enumitem,microtype}
+\usepackage[hidelinks]{hyperref}
+\definecolor{navy}{HTML}{153D6B}
+\definecolor{soft}{HTML}{555555}
+\definecolor{side}{HTML}{C9D6E6}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\topskip}{0pt}
+\newlength{\sidew}\setlength{\sidew}{6.2cm}
+% section titles
+\newcommand{\sidesec}[1]{\vspace{9pt}{\color{white}\bfseries\large #1}\par\vspace{2pt}{\color{side}\rule{0.85\linewidth}{0.4pt}}\par\vspace{4pt}}
+\newcommand{\mainsec}[1]{\par\vspace{7pt}{\color{navy}\bfseries\Large #1}\par\vspace{1pt}{\color{navy!40}\rule{4.5cm}{0.6pt}}\par\vspace{4pt}}
+% side items: \sitem{title}{detail}
+\newcommand{\sitem}[2]{{\color{white}\bfseries #1}\par{\color{side}\small #2}\par\vspace{3pt}}
+\newcommand{\sline}[1]{{\color{white} #1}\par\vspace{3pt}}
+% main entries: \entry{dates}{title}{place}
+\newcommand{\entry}[3]{{\color{navy}\bfseries\footnotesize #1}\par\vspace{1pt}{\bfseries #2}\par{\color{soft}#3}\par\vspace{5pt}}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=2pt,parsep=0pt,label=\textbullet}
+\newcommand{\cvbody}[2]{%
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[navy] (current page.north west) rectangle ([xshift=\sidew]current page.south west);
+\end{tikzpicture}%
+\noindent
+\begin{minipage}[t]{\sidew}
+\vspace{1.2cm}
+\hspace*{0.75cm}\begin{minipage}[t]{\dimexpr\sidew-1.4cm}\raggedright #1\end{minipage}
+\end{minipage}%
+\begin{minipage}[t]{\dimexpr\paperwidth-\sidew}
+\vspace{0.9cm}
+\hspace*{0.7cm}\begin{minipage}[t]{\dimexpr\paperwidth-\sidew-1.4cm}#2\end{minipage}
+\end{minipage}}
